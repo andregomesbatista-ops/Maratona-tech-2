@@ -1,0 +1,1240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="SenhaSegura — projeto educativo sobre senhas fracas, riscos e segurança digital."
+    >
+
+    <title>SenhaSegura | Maratona Tech 2026</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================================================
+         HEADER
+    ========================================================= -->
+
+    <header>
+        <nav class="container">
+
+            <a href="#inicio" class="logo" aria-label="SenhaSegura - início">
+                <div class="logo-icon">🔐</div>
+                <div>Senha<span>Segura</span></div>
+            </a>
+
+            <ul class="menu" id="menu">
+
+                <li>
+                    <a href="#problema">Problema</a>
+                </li>
+
+                <li>
+                    <a href="#fluxograma">Fluxograma</a>
+                </li>
+
+                <li>
+                    <a href="#riscos">Riscos</a>
+                </li>
+
+                <li>
+                    <a href="#prevencao">Prevenção</a>
+                </li>
+
+                <li>
+                    <a href="#ferramentas">Ferramentas</a>
+                </li>
+
+                <li>
+                    <a href="#quiz">Quiz</a>
+                </li>
+
+            </ul>
+
+            <div class="header-actions">
+
+                <button
+                    class="icon-button"
+                    id="themeButton"
+                    type="button"
+                    aria-label="Alternar tema"
+                    title="Alternar tema"
+                >
+                    🌙
+                </button>
+
+                <button
+                    class="menu-button"
+                    id="menuButton"
+                    type="button"
+                    aria-label="Abrir menu"
+                    aria-expanded="false"
+                >
+                    ☰
+                </button>
+
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- =====================================================
+             HERO
+        ====================================================== -->
+
+        <section class="hero" id="inicio">
+
+            <div class="container">
+
+                <div class="hero-content reveal active">
+
+                    <div class="tag">
+                        MARATONA TECH 2026 • DILEMAS DIGITAIS
+                    </div>
+
+                    <h1>
+                        SENHAS
+                        <span>FRACAS</span>
+                    </h1>
+
+                    <p>
+                        Uma senha aparentemente simples pode ser a porta
+                        de entrada para invasões, golpes, perda de contas
+                        e exposição de informações pessoais.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a
+                            href="#problema"
+                            class="btn btn-primary"
+                        >
+                            Entender o problema →
+                        </a>
+
+                        <a
+                            href="#ferramentas"
+                            class="btn btn-secondary"
+                        >
+                            🔐 Testar uma senha
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="hero-visual" aria-hidden="true">
+
+                <div class="hero-orbit"></div>
+
+                <div class="hero-lock">
+                    🔒
+                </div>
+
+                <div class="hero-shield">
+                    🛡️ Proteção digital
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =====================================================
+             PROBLEMA
+        ====================================================== -->
+
+        <section id="problema">
+
+            <div class="container">
+
+                <div class="section-title reveal">
+
+                    <span>01 • QUAL É O PROBLEMA?</span>
+
+                    <h2>
+                        Por que senhas fracas são perigosas?
+                    </h2>
+
+                    <p>
+                        Muitas pessoas escolhem senhas pensando apenas
+                        em facilidade de lembrar, mas isso pode facilitar
+                        tentativas de acesso indevido.
+                    </p>
+
+                </div>
+
+                <div class="problem-grid">
+
+                    <article class="problem-card reveal">
+
+                        <div class="problem-icon">
+                            🔓
+                        </div>
+
+                        <h3>
+                            Senhas previsíveis
+                        </h3>
+
+                        <p>
+                            Sequências simples, nomes, datas e palavras
+                            muito comuns podem ser mais fáceis de adivinhar.
+                        </p>
+
+                    </article>
+
+                    <article class="problem-card reveal">
+
+                        <div class="problem-icon">
+                            🕵️
+                        </div>
+
+                        <h3>
+                            Tentativas de descoberta
+                        </h3>
+
+                        <p>
+                            Contas podem sofrer tentativas automatizadas
+                            ou baseadas em informações que já estão
+                            disponíveis publicamente.
+                        </p>
+
+                    </article>
+
+                    <article class="problem-card reveal">
+
+                        <div class="problem-icon">
+                            📱
+                        </div>
+
+                        <h3>
+                            Muitas contas
+                        </h3>
+
+                        <p>
+                            Quando uma pessoa reutiliza a mesma senha,
+                            um problema em uma conta pode aumentar o risco
+                            para outras.
+                        </p>
+
+                    </article>
+
+                    <article class="problem-card reveal">
+
+                        <div class="problem-icon">
+                            ⚠️
+                        </div>
+
+                        <h3>
+                            Falta de proteção adicional
+                        </h3>
+
+                        <p>
+                            Sem autenticação em dois fatores, uma senha
+                            comprometida pode representar um risco ainda maior.
+                        </p>
+
+                    </article>
+
+                </div>
+
+                <div class="password-examples">
+
+                    <div class="example-box weak reveal">
+
+                        <h3>
+                            ❌ Exemplos de senhas fracas
+                        </h3>
+
+                        <div class="password-item">
+                            <span>123456</span>
+                            <span>⚠️</span>
+                        </div>
+
+                        <div class="password-item">
+                            <span>senha123</span>
+                            <span>⚠️</span>
+                        </div>
+
+                        <div class="password-item">
+                            <span>andre123</span>
+                            <span>⚠️</span>
+                        </div>
+
+                        <div class="password-item">
+                            <span>01012010</span>
+                            <span>⚠️</span>
+                        </div>
+
+                    </div>
+
+                    <div class="example-box strong reveal">
+
+                        <h3>
+                            ✅ Características de uma senha melhor
+                        </h3>
+
+                        <div class="password-item">
+                            <span>12+ caracteres</span>
+                            <span>✓</span>
+                        </div>
+
+                        <div class="password-item">
+                            <span>Letras maiúsculas e minúsculas</span>
+                            <span>✓</span>
+                        </div>
+
+                        <div class="password-item">
+                            <span>Números e símbolos</span>
+                            <span>✓</span>
+                        </div>
+
+                        <div class="password-item">
+                            <span>Sem dados pessoais óbvios</span>
+                            <span>✓</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =====================================================
+             FLUXOGRAMA
+        ====================================================== -->
+
+        <section id="fluxograma">
+
+            <div class="container">
+
+                <div class="section-title reveal">
+
+                    <span>02 • COMO ELE ACONTECE?</span>
+
+                    <h2>
+                        Fluxograma do problema
+                    </h2>
+
+                    <p>
+                        Entenda de forma visual como uma escolha insegura
+                        pode aumentar os riscos para uma conta.
+                    </p>
+
+                </div>
+
+                <div class="flow reveal">
+
+                    <div class="flow-main">
+
+                        <div class="flow-box flow-start">
+
+                            <h3>
+                                🟢 INÍCIO
+                            </h3>
+
+                            <p>
+                                O usuário precisa criar uma senha.
+                            </p>
+
+                        </div>
+
+                        <div class="arrow">
+                            ↓
+                        </div>
+
+                        <div class="flow-box">
+
+                            <h3>
+                                👤 Usuário cria uma senha
+                            </h3>
+
+                            <p>
+                                A pessoa escolhe uma senha para proteger
+                                sua conta.
+                            </p>
+
+                        </div>
+
+                        <div class="arrow">
+                            ↓
+                        </div>
+
+                        <div class="flow-decision">
+
+                            <div class="flow-decision-content">
+                                🔍
+                                <br>
+                                <strong>
+                                    A senha é segura?
+                                </strong>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="flow-branches">
+
+                        <div class="branch">
+
+                            <div class="branch-label label-no">
+                                ❌ NÃO
+                            </div>
+
+                            <div class="flow-box flow-danger">
+
+                                <h3>
+                                    ⚠️ Senha fraca
+                                </h3>
+
+                                <p>
+                                    Pode conter padrões previsíveis,
+                                    informações pessoais ou ser curta.
+                                </p>
+
+                            </div>
+
+                            <div class="arrow">
+                                ↓
+                            </div>
+
+                            <div class="flow-box flow-danger">
+
+                                <h3>
+                                    🕵️ Tentativa de acesso
+                                </h3>
+
+                                <p>
+                                    Alguém pode tentar descobrir ou utilizar
+                                    a senha comprometida.
+                                </p>
+
+                            </div>
+
+                            <div class="arrow">
+                                ↓
+                            </div>
+
+                            <div class="flow-decision">
+
+                                <div class="flow-decision-content">
+                                    🔓
+                                    <br>
+                                    <strong>
+                                        Consegue acessar?
+                                    </strong>
+                                </div>
+
+                            </div>
+
+                            <div class="flow-box flow-danger">
+
+                                <h3>
+                                    🚨 SIM
+                                </h3>
+
+                                <p>
+                                    A conta pode ser comprometida,
+                                    dependendo das circunstâncias.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="branch">
+
+                            <div class="branch-label label-yes">
+                                ✅ SIM
+                            </div>
+
+                            <div class="flow-box flow-safe">
+
+                                <h3>
+                                    🔐 Senha forte
+                                </h3>
+
+                                <p>
+                                    A senha possui características que
+                                    dificultam sua descoberta.
+                                </p>
+
+                            </div>
+
+                            <div class="arrow">
+                                ↓
+                            </div>
+
+                            <div class="flow-box flow-safe">
+
+                                <h3>
+                                    🛡️ Conta mais protegida
+                                </h3>
+
+                                <p>
+                                    O usuário pode adicionar autenticação
+                                    em dois fatores.
+                                </p>
+
+                            </div>
+
+                            <div class="arrow">
+                                ↓
+                            </div>
+
+                            <div class="flow-box flow-safe">
+
+                                <h3>
+                                    🟢 FIM
+                                </h3>
+
+                                <p>
+                                    Boas práticas ajudam a reduzir
+                                    os riscos.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =====================================================
+             RISCOS
+        ====================================================== -->
+
+        <section id="riscos">
+
+            <div class="container">
+
+                <div class="section-title reveal">
+
+                    <span>03 • QUAIS SÃO OS RISCOS?</span>
+
+                    <h2>
+                        O que pode acontecer?
+                    </h2>
+
+                    <p>
+                        Clique em cada cartão para entender melhor
+                        uma possível consequência.
+                    </p>
+
+                </div>
+
+                <div class="risk-grid">
+
+                    <button
+                        class="risk-card reveal"
+                        type="button"
+                        onclick="openRisk('conta')"
+                    >
+                        <div class="icon">🔓</div>
+
+                        <h3>
+                            Perda da conta
+                        </h3>
+
+                        <p>
+                            O usuário pode perder o acesso a redes sociais,
+                            e-mail, jogos e aplicativos.
+                        </p>
+
+                        <span class="risk-more">
+                            Clique para saber mais →
+                        </span>
+                    </button>
+
+                    <button
+                        class="risk-card reveal"
+                        type="button"
+                        onclick="openRisk('dados')"
+                    >
+                        <div class="icon">🗂️</div>
+
+                        <h3>
+                            Roubo de dados
+                        </h3>
+
+                        <p>
+                            Informações pessoais e outros conteúdos
+                            podem ficar expostos.
+                        </p>
+
+                        <span class="risk-more">
+                            Clique para saber mais →
+                        </span>
+                    </button>
+
+                    <button
+                        class="risk-card reveal"
+                        type="button"
+                        onclick="openRisk('golpes')"
+                    >
+                        <div class="icon">🎭</div>
+
+                        <h3>
+                            Golpes
+                        </h3>
+
+                        <p>
+                            Uma conta comprometida pode ser utilizada
+                            para tentar enganar outras pessoas.
+                        </p>
+
+                        <span class="risk-more">
+                            Clique para saber mais →
+                        </span>
+                    </button>
+
+                    <button
+                        class="risk-card reveal"
+                        type="button"
+                        onclick="openRisk('financeiro')"
+                    >
+                        <div class="icon">💰</div>
+
+                        <h3>
+                            Prejuízo financeiro
+                        </h3>
+
+                        <p>
+                            Contas comprometidas podem facilitar tentativas
+                            de fraude ou causar prejuízos.
+                        </p>
+
+                        <span class="risk-more">
+                            Clique para saber mais →
+                        </span>
+                    </button>
+
+                    <button
+                        class="risk-card reveal"
+                        type="button"
+                        onclick="openRisk('privacidade')"
+                    >
+                        <div class="icon">👁️</div>
+
+                        <h3>
+                            Perda de privacidade
+                        </h3>
+
+                        <p>
+                            Informações privadas podem ficar acessíveis
+                            a terceiros.
+                        </p>
+
+                        <span class="risk-more">
+                            Clique para saber mais →
+                        </span>
+                    </button>
+
+                    <button
+                        class="risk-card reveal"
+                        type="button"
+                        onclick="openRisk('outras')"
+                    >
+                        <div class="icon">📱</div>
+
+                        <h3>
+                            Outras contas em risco
+                        </h3>
+
+                        <p>
+                            Reutilizar a mesma senha aumenta o impacto
+                            de um possível comprometimento.
+                        </p>
+
+                        <span class="risk-more">
+                            Clique para saber mais →
+                        </span>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =====================================================
+             PREVENÇÃO
+        ====================================================== -->
+
+        <section id="prevencao">
+
+            <div class="container">
+
+                <div class="section-title reveal">
+
+                    <span>04 • COMO EVITAR?</span>
+
+                    <h2>
+                        Proteja suas contas
+                    </h2>
+
+                    <p>
+                        Pequenas mudanças de hábito podem melhorar
+                        bastante a segurança digital.
+                    </p>
+
+                </div>
+
+                <div class="tips">
+
+                    <article class="tip reveal">
+
+                        <div class="check">✓</div>
+
+                        <div>
+                            <h3>
+                                Use senhas longas
+                            </h3>
+
+                            <p>
+                                Prefira senhas ou frases-senha longas,
+                                em vez de depender apenas de símbolos.
+                            </p>
+                        </div>
+
+                    </article>
+
+                    <article class="tip reveal">
+
+                        <div class="check">✓</div>
+
+                        <div>
+                            <h3>
+                                Misture caracteres
+                            </h3>
+
+                            <p>
+                                Combine diferentes tipos de caracteres
+                                quando isso ajudar na criação da senha.
+                            </p>
+                        </div>
+
+                    </article>
+
+                    <article class="tip reveal">
+
+                        <div class="check">✓</div>
+
+                        <div>
+                            <h3>
+                                Evite informações pessoais
+                            </h3>
+
+                            <p>
+                                Não utilize nome, aniversário, telefone,
+                                endereço ou informações fáceis de associar.
+                            </p>
+                        </div>
+
+                    </article>
+
+                    <article class="tip reveal">
+
+                        <div class="check">✓</div>
+
+                        <div>
+                            <h3>
+                                Não reutilize senhas
+                            </h3>
+
+                            <p>
+                                Use senhas diferentes para serviços
+                                diferentes, especialmente os importantes.
+                            </p>
+                        </div>
+
+                    </article>
+
+                    <article class="tip reveal">
+
+                        <div class="check">✓</div>
+
+                        <div>
+                            <h3>
+                                Ative o 2FA
+                            </h3>
+
+                            <p>
+                                A autenticação em dois fatores adiciona
+                                uma camada extra de proteção.
+                            </p>
+                        </div>
+
+                    </article>
+
+                    <article class="tip reveal">
+
+                        <div class="check">✓</div>
+
+                        <div>
+                            <h3>
+                                Cuidado com links
+                            </h3>
+
+                            <p>
+                                Verifique o endereço do site antes de
+                                informar sua senha.
+                            </p>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =====================================================
+             FERRAMENTAS
+        ====================================================== -->
+
+        <section id="ferramentas">
+
+            <div class="container">
+
+                <div class="section-title reveal">
+
+                    <span>05 • PROTÓTIPOS DIGITAIS</span>
+
+                    <h2>
+                        Aprenda na prática
+                    </h2>
+
+                    <p>
+                        Teste uma senha fictícia e experimente gerar
+                        uma senha aleatória.
+                    </p>
+
+                </div>
+
+                <div class="tools-grid">
+
+                    <!-- CHECKER -->
+
+                    <div class="tool-card reveal">
+
+                        <h3>
+                            🔐 Verificador de senha
+                        </h3>
+
+                        <p>
+                            Veja algumas características de segurança
+                            da senha digitada.
+                        </p>
+
+                        <div class="input-container">
+
+                            <input
+                                type="password"
+                                id="password"
+                                placeholder="Digite uma senha de teste..."
+                                autocomplete="off"
+                                oninput="checkPassword()"
+                                aria-label="Senha para análise"
+                            >
+
+                            <button
+                                class="toggle-password"
+                                id="togglePasswordButton"
+                                type="button"
+                                onclick="togglePassword()"
+                                aria-label="Mostrar senha"
+                            >
+                                👁️
+                            </button>
+
+                        </div>
+
+                        <div class="strength-bar">
+                            <div
+                                class="strength-fill"
+                                id="strengthFill"
+                            ></div>
+                        </div>
+
+                        <div
+                            class="strength-text"
+                            id="strengthText"
+                        >
+                            Digite uma senha para começar.
+                        </div>
+
+                        <div class="criteria">
+
+                            <div
+                                class="criterion"
+                                id="length"
+                            >
+                                ○ 12 caracteres ou mais
+                            </div>
+
+                            <div
+                                class="criterion"
+                                id="upper"
+                            >
+                                ○ Letra maiúscula
+                            </div>
+
+                            <div
+                                class="criterion"
+                                id="lower"
+                            >
+                                ○ Letra minúscula
+                            </div>
+
+                            <div
+                                class="criterion"
+                                id="number"
+                            >
+                                ○ Número
+                            </div>
+
+                            <div
+                                class="criterion"
+                                id="symbol"
+                            >
+                                ○ Símbolo
+                            </div>
+
+                            <div
+                                class="criterion"
+                                id="different"
+                            >
+                                ○ Sem padrões óbvios
+                            </div>
+
+                        </div>
+
+                        <p class="checker-note">
+                            🔒 Demonstração local: a senha digitada
+                            não é enviada para um servidor.
+                        </p>
+
+                    </div>
+
+                    <!-- GERADOR -->
+
+                    <div class="tool-card reveal">
+
+                        <h3>
+                            🎲 Gerador de senha
+                        </h3>
+
+                        <p>
+                            Gere uma senha aleatória para usar como
+                            exemplo no projeto.
+                        </p>
+
+                        <div class="generated-password">
+
+                            <input
+                                type="text"
+                                id="generatedPassword"
+                                readonly
+                                value="Clique em gerar"
+                                aria-label="Senha gerada"
+                            >
+
+                            <button
+                                class="btn btn-secondary"
+                                type="button"
+                                onclick="copyGeneratedPassword()"
+                                title="Copiar senha"
+                            >
+                                📋
+                            </button>
+
+                        </div>
+
+                        <div class="generator-options">
+
+                            <label>
+                                Comprimento:
+                                <input
+                                    type="number"
+                                    id="passwordLength"
+                                    min="8"
+                                    max="32"
+                                    value="16"
+                                >
+                            </label>
+
+                            <label>
+                                <input
+                                    type="checkbox"
+                                    id="includeUpper"
+                                    checked
+                                >
+                                Maiúsculas
+                            </label>
+
+                            <label>
+                                <input
+                                    type="checkbox"
+                                    id="includeNumbers"
+                                    checked
+                                >
+                                Números
+                            </label>
+
+                            <label>
+                                <input
+                                    type="checkbox"
+                                    id="includeSymbols"
+                                    checked
+                                >
+                                Símbolos
+                            </label>
+
+                        </div>
+
+                        <button
+                            class="btn btn-primary"
+                            type="button"
+                            onclick="generatePassword()"
+                        >
+                            ✨ Gerar senha
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =====================================================
+             QUIZ
+        ====================================================== -->
+
+        <section id="quiz">
+
+            <div class="container">
+
+                <div class="section-title reveal">
+
+                    <span>06 • DESAFIO</span>
+
+                    <h2>
+                        🧠 Teste seus conhecimentos
+                    </h2>
+
+                    <p>
+                        Responda às perguntas e descubra quanto
+                        você aprendeu sobre segurança digital.
+                    </p>
+
+                </div>
+
+                <div class="quiz reveal" id="quizBox">
+
+                    <div class="quiz-top">
+
+                        <span id="quizCounter">
+                            Pergunta 1 de 5
+                        </span>
+
+                        <span id="quizScore">
+                            Pontos: 0
+                        </span>
+
+                    </div>
+
+                    <div class="quiz-progress">
+                        <div
+                            class="quiz-progress-fill"
+                            id="quizProgress"
+                        ></div>
+                    </div>
+
+                    <div
+                        class="question"
+                        id="quizQuestion"
+                    ></div>
+
+                    <div id="quizOptions"></div>
+
+                    <div
+                        class="quiz-result"
+                        id="quizResult"
+                    ></div>
+
+                    <div class="quiz-controls">
+
+                        <button
+                            class="btn btn-primary"
+                            id="nextQuestion"
+                            type="button"
+                            style="display:none;"
+                            onclick="nextQuizQuestion()"
+                        >
+                            Próxima →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =====================================================
+             CONCLUSÃO
+        ====================================================== -->
+
+        <section class="conclusion">
+
+            <div class="container">
+
+                <div class="conclusion-box reveal">
+
+                    <div class="big-lock">
+                        🔐
+                    </div>
+
+                    <h2>
+                        Sua senha é uma chave.
+                        Proteja o que está atrás dela.
+                    </h2>
+
+                    <p>
+                        Senhas fortes, diferentes e acompanhadas
+                        de autenticação em dois fatores ajudam
+                        a reduzir os riscos digitais.
+                    </p>
+
+                    <br>
+
+                    <p>
+                        <strong>
+                            Pense antes de criar.
+                            Proteja suas informações.
+                            Proteja você.
+                        </strong>
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- =========================================================
+         FOOTER
+    ========================================================== -->
+
+    <footer>
+
+        <div class="container">
+
+            <div class="footer-logo">
+                🔐 SenhaSegura • Maratona Tech 2026
+            </div>
+
+            <p>
+                Projeto educativo sobre segurança digital.
+            </p>
+
+            <p>
+                Desenvolvido para fins educacionais.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- =========================================================
+         MODAL DE RISCOS
+    ========================================================== -->
+
+    <div
+        class="risk-modal"
+        id="riskModal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="riskModalTitle"
+        aria-hidden="true"
+    >
+
+        <div class="risk-modal-content">
+
+            <button
+                class="risk-close"
+                type="button"
+                onclick="closeRisk()"
+                aria-label="Fechar janela"
+            >
+                ×
+            </button>
+
+            <div
+                class="risk-modal-icon"
+                id="riskModalIcon"
+            >
+                ⚠️
+            </div>
+
+            <h2 id="riskModalTitle">
+                Risco
+            </h2>
+
+            <p id="riskModalText">
+                Informações sobre o risco.
+            </p>
+
+            <div
+                class="risk-warning"
+                id="riskModalWarning"
+            >
+                Informação educativa.
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- =========================================================
+         TOAST
+    ========================================================== -->
+
+    <div
+        class="toast"
+        id="toast"
+        role="status"
+        aria-live="polite"
+    ></div>
+
+    <!-- =========================================================
+         JAVASCRIPT
+    ========================================================== -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
